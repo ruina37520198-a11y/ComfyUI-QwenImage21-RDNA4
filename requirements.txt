@@ -1,0 +1,2 @@
+# Uses ComfyUI's bundled PyTorch (ROCm 7.2+), comfy_kitchen, and safetensors.
+# No extra third-party packages required.

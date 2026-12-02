@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.tmp.bin
+*.tmp.st
+*.safetensors
+*.pt
+*.png
+*.webp
+*.jpg
+.DS_Store
+Thumbs.db

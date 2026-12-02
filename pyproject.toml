@@ -1,0 +1,17 @@
+[project]
+name = "comfyui-qwenimage21-rdna4"
+description = "AMD RDNA 4 (RX 9070) native HIP acceleration hooks, 102x Qwen3-VL Vision speedup, exact strip-tiled WanVAE, Windows WDDM VRAM tuning, and rotated-domain offline LoRA fusion for Qwen-Image-2.1 in ComfyUI."
+version = "1.0.0"
+license = { file = "LICENSE" }
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/ruina37520198-a11y/ComfyUI-QwenImage21-RDNA4"
+"Pre-Fused Weights (Hugging Face)" = "https://huggingface.co/Roland2531/Qwen-Image-2.1-RDNA4-RX9070"
+
+[tool.comfy]
+PublisherId = "roland2531"
+DisplayName = "ComfyUI-QwenImage21-RDNA4"
+Icon = ""
